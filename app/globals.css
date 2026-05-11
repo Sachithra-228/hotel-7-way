@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-espresso antialiased;
+}
+
+main {
+  @apply overflow-x-hidden;
+}
+
+.section-padding {
+  @apply px-4 py-16 sm:px-6 lg:px-8 lg:py-24;
+}
+
+.container-width {
+  @apply mx-auto w-full max-w-7xl;
+}
+
+.card-surface {
+  @apply rounded-2xl border border-cocoa/10 bg-white/90 shadow-soft;
+}
+
+
